@@ -26,6 +26,16 @@ color: #ff(紅)00(綠)00(藍)
 
 <hr>
 
+## HTML樣式
+
+< p>I am normal</p >
+
+< p style="color:red;">I am red</p >
+
+< p style="color:blue;">I am blue</p >
+
+< p style="font-size:50px;">I am big</p >
+
 ## 章節總結
 <pre>
 所有HTML元素都可以具有屬性
