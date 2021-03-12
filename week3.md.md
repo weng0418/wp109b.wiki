@@ -23,21 +23,17 @@ id選擇器使用HTML元素的id屬性來選擇特定元素。
 要選擇具有特定ID的元素，需要寫一個井字號，後跟該元素的ID。
 
 ## HTML和CSS註釋：
-CSS註釋使用以開頭/*和結尾*/：
 
-HTML註釋使用<!--...-->添加註釋 。
+HTML註釋使用 < !--...-- > 添加註釋 。
 
-## CSS背景重複
-默認情況下，該background-image屬性在水平和垂直方向上重複圖像。
+CSS註釋使用以開頭 /* 和結尾 */：
 
 
 
 
 
-
-
-
-## 補充：
+## 課程補充：
+![](https://github.com/weng0418/wp109b/blob/main/homework/jpg/week3%E8%A3%9C%E5%85%85.jpg)
 無 對應到 tag :h1 p a
 
 #對應到 if : < p id = "x" >.< /p >
@@ -49,3 +45,4 @@ HTML註釋使用<!--...-->添加註釋 。
                     ↑  
                 .x{   }
 
+# 部分內容來源自(https://www.w3schools.com/)
