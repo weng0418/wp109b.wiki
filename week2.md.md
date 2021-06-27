@@ -152,3 +152,5 @@ CSS節省了大量工作。它可以一次控制多個網頁的佈局。
 </pre>
 
 # 部分內容來源自(https://www.w3schools.com/)
+# 補充:
+![image](https://github.com/weng0418/wp109b/blob/main/homework/jpg/Week2.jpg)
