@@ -65,3 +65,8 @@
 
 行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。
 ```
+
+# 補充:
+![image](https://github.com/weng0418/wp109b/blob/main/homework/Week1-1.jpg)
+![image](https://github.com/weng0418/wp109b/blob/main/homework/jpg/Week1-2.jpg)
+![image](https://github.com/weng0418/wp109b/blob/main/homework/jpg/Week1-3.jpg)
